@@ -2,7 +2,7 @@
     --clr--dark: #777777;
     --clr--light: #f6f6f6;
     --clr--bg: #d0cece;
-    --clr--otl: black;
+    --clr--otl: #000000;
 }
 
 body {
@@ -15,6 +15,7 @@ body {
 }
 
 .login {
+    position: relative;
     background-color: var(--clr--bg);
     border-radius: 20px;
     max-width: 25em;
@@ -29,7 +30,8 @@ body {
 }
 
 .email,
-.password {
+.password,
+.fullname {
     display: flex;
     flex-direction: column;
     padding: 10px;
@@ -52,7 +54,7 @@ input {
     box-shadow:
         inset -5px -5px 10px var(--clr--light),
         inset 5px 5px 10px var(--clr--dark);
-        transition: box-shadow 0.15s;
+    transition: box-shadow 0.15s;
 }
 
 button {
@@ -71,7 +73,8 @@ button {
     transition: box-shadow 0.15s;
 }
 
-.login-button {
+.login-button,
+.sign-up-button {
     align-items: center;
     justify-content: center;
     display: flex;
@@ -106,6 +109,29 @@ input:focus-visible {
     color: #565555;
 }
 
-.welcome {
-    margin-bottom: 20px;
+.toggle {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 1px;
+    right: 10px;
+    top: 10px;    
+}
+
+.toggle button {
+    max-width: 100%;
+    width: 5em;
+    font-size: 12px;
+    font-weight: 650;
+
+}
+
+.toggle button.active {
+    box-shadow:
+        inset -5px -5px 10px var(--clr--light),
+        inset 5px 5px 10px var(--clr--dark);
+}
+
+.hidden {
+    display: none;
 }
