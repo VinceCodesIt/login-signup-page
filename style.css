@@ -36,6 +36,7 @@ body {
     flex-direction: column;
     padding: 10px;
     letter-spacing: 2px;
+     width: 100%;
 }
 
 form {
@@ -115,7 +116,7 @@ input:focus-visible {
     flex-direction: row;
     gap: 1px;
     right: 10px;
-    top: 10px;    
+    top: 10px;
 }
 
 .toggle button {
@@ -130,6 +131,37 @@ input:focus-visible {
     box-shadow:
         inset -5px -5px 10px var(--clr--light),
         inset 5px 5px 10px var(--clr--dark);
+}
+
+.error {
+    color: #4D0000;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.show{
+    position: relative;
+    display: flex;  
+}
+
+.show input{
+     flex: 1;
+    padding-right: 2em;
+}
+
+.showPassword{
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    width: 2em;
+    height: 2em;
+    font-size: 12px;
+    right: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    box-shadow: none;
 }
 
 .hidden {
